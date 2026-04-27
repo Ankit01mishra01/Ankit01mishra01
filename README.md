@@ -24,7 +24,7 @@ I wasn't just learning to code. I was learning to **build things that matter.**
 ```
 Name      →  Ankit Mishra
 Role      →  Full-Stack Developer + AI Builder
-Status    →  Final year @ VIT Bhopal · Actively looking for SDE roles
+Status    →  Btech Graduate @ VIT Bhopal · Actively looking for SDE roles
 Superpower→  Turning LLM APIs into products people actually use
 Mode      →  Remote-first · Ship fast · Iterate faster
 ```
